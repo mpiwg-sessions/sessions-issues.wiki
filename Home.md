@@ -7,7 +7,11 @@ The mailing list for this working group is:
 * [Mailing archives](http://lists.mpi-forum.org/mpiwg-sessions/)
 * [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo.cgi/mpiwg-sessions)
 
+Regular meeting time:
+
+* Every other Monday, starting March 21, 2016
+* 1pm US Eastern time ([Webex link](https://cisco.webex.com/ciscosales/j.php?MTID=me1a76ec7a48acaf4b0a9049af0711edd))
+
 Links:
 
-* [Doodle to find a regular meeting time](http://doodle.com/poll/fim6ui235yibyzne)
 * [2016-03-02 MPI Forum meeting](2016-03-02-forum/2016-03-02)
