@@ -14,6 +14,7 @@ Regular meeting time:
 
 Links:
 
+* [2016-12-12 Webex](2016-12-12-webex)
 * [2016-11-28 Webex](2016-11-28-webex)
 * [2016-10-31 Webex](2016-10-31-webex)
 * [2016-08-08 Webex](2016-08-08-webex)
