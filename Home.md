@@ -5,7 +5,7 @@ This working group was created to continue the discussions surrounding [the idea
 The mailing list for this working group is:
 
 * [Mailing archives](http://lists.mpi-forum.org/mpiwg-sessions/)
-* [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo.cgi/mpiwg-sessions)
+* [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo/mpiwg-sessions)
 
 Regular meeting time:
 
