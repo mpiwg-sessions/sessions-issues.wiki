@@ -10,7 +10,7 @@ The mailing list for this working group is:
 Regular meeting time:
 
 * Every other Monday, starting March 21, 2016
-* 1pm US Eastern time ([Webex link](https://cisco.webex.com/ciscosales/j.php?MTID=me1a76ec7a48acaf4b0a9049af0711edd))
+* 1pm US Eastern time ([Webex link](https://cisco.webex.com/ciscosales/j.php?MTID=m89b1ded9c40a23faf039dbe8e6ee2864))
 
 Links:
 
