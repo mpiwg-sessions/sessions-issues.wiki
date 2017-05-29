@@ -1,6 +1,8 @@
 # MPI Sessions working group wiki
 
-This working group was created to continue the discussions surrounding [the ideas presented at the February 2016 MPI Forum meeting in Chicago, IL, USA](http://meetings.mpi-forum.org/secretary/2016/03/slides/mpi-sessions.pdf).
+This working group was created to continue the discussions surrounding the ideas initially presented at the February 2016 MPI Forum meeting in Chicago, IL, USA.
+The latest version of the slides can be found here:
+https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-12-webex.pptx
 
 The mailing list for this working group is:
 
