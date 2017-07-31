@@ -13,7 +13,7 @@ Regular meeting time:
 
 * Every other Monday, starting March 21, 2016
 * 1pm US Eastern time
-* Webex link is not posted publicly; please ask for it off-list
+* Webex link is not posted publicly; please ask for it off-list (![email image](https://github.com/mpiwg-sessions/sessions-issues/wiki/email-address-image.gif))
 
 Links:
 
