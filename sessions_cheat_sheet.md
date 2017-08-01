@@ -6,15 +6,19 @@ and hence do all the great things that the current MPI API allows one to do, onc
 
 ## General Scheme
 
-The figure below illustrates the general scheme for using an MPI Session.  First one creates a session using ```MPI_Sesson_init```, 
-which returns a session handle to the application. Ths session handle can then be used to query the runtime using the ```MPI_Session_get_names```
+The figure below illustrates the general scheme for using an MPI Session:  
+* First one creates a session using ```MPI_Sesson_init```, 
+which returns a session handle to the application; 
+* This session handle can then be used to query the runtime using the ```MPI_Session_get_names```
 method.  This returns a NULL terminated array of strings.  Currently the WG is favoring that these strings have a URI format,
 e.g. ```mpi://WORLD``` being the string associated with the resources pertaining to ```MPI_COMM_WORLD``` (in a pre-Sessions MPI
-world).  The manner in which the runtime associates these strings with resources is considered outside the scope of the MPI standard.
+world).  
 Each one of these strings is also associated with an ```MPI_Info``` object.  This object can be retrieved using the
 ```MPI_Session_get_info``` method.  The returned ```MPI_Info``` object can then be queried using pre-defined keys and existing
-MPI info query methods.  A MPI group can be instantiated from a session and one of the strings returned from ```MPI_Session_get_names```
-using the ```MPI_Group_create_from_session``` method.  The application can then use the existing ```MPI_Comm_create_from_group```
+MPI info query methods;  
+* A MPI group can be instantiated from a session and one of the strings returned from ```MPI_Session_get_names```
+using the ```MPI_Group_create_from_session``` method:  
+* The application can then use the existing ```MPI_Comm_create_from_group```
 method to obtain a communicator.
 
 ![](https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions.png)
@@ -103,5 +107,5 @@ OUT MPI_Comm *comm)
 ```
 This function is proposed as an alternative way to create a MPI communicator from a MPI group.  The ```tag``` argument allows the MPI implementation to
 discriminate between potentially concurrent calls by the application to create multiple MPI communicators using the same supplied group.  The function
-also allows for an alternate ```errhandler``` to be associated with the returned communicator as part of the communicator creation procedure.
+also allows for an alternate ```errhandler``` to be invoked if the ```MPI_Create_comm_from_group``` method encounters an internal error.
 
