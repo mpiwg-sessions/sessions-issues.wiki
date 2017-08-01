@@ -43,7 +43,7 @@ returned ```info``` object using existing MPI info object methods.  The ```size`
 
 ## API in a nutshell
 
-* Initialization/Finalization
+### Initialization/Finalization
 ```
 MPI_Session_init(
 INOUT MPI_Flags *flags,
@@ -66,7 +66,7 @@ INOUT MPI_Session *session)
 This function is the Session level equivalent of ```MPI_Finalize```.  It can block waiting for destruction of objects derived from the Session handle.
 Every initialized Session must be finalized using ```MPI_Session_finalize```.
 
-* Runtime Query Functions
+### Runtime Query Functions
 ```
 MPI_Session_get_names(
 IN MPI_Session session,
@@ -83,7 +83,7 @@ OUT MPI_Info *info)
 This function is used to query properties of a specific ```set```.  The returned ```info``` object can in turn be queried with existing MPI info object query
 functions.
 
-* Group and Communicator Management Functions
+### Group and Communicator Management Functions
 ```
 MPI_Group_create_from_session_name(
 IN MPI_Session session,
