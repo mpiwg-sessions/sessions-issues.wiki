@@ -17,6 +17,8 @@ MPI info query methods.  A MPI group can be instantiated from a session and one 
 using the ```MPI_Group_create_from_session``` method.  The application can then use the existing ```MPI_Comm_create_from_group```
 method to obtain a communicator.
 
+![](https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions.png)
+
 ## Process Sets
 
 Process sets are the mechanism for MPI applications to query the runtime.  Each process set has a unique ```set name```.  In the current
