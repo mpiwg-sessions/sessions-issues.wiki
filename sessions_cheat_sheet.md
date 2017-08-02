@@ -60,7 +60,14 @@ IN MPI_Info info,
 IN MPI_Errhandler errhandler,
 OUT MPI_Session *session)
 ```
-This function initializes a Session and returns the associated Session handle.  What is the flags argument for?
+This function initializes a Session and returns the associated Session handle.  The flags argument is currently thought of
+as a place where the application can request capabilities it would like to have for MPI objects associated with the sesssion, and as output what the implementation can provide.  Right now this is what we have for possible flags:
+```
+MPI_FLAG_THREAD_NONCONCURRENT_SINGLE
+MPI_FLAG_THREAD_NONCONCURRENT_FUNNELED
+MPI_FLAG_THREAD_NONCONCURRENT_SERIALIZED
+MPI_FLAG_THREAD_CONCURRENT
+```
 The ```info``` argument can be used for specifying
 the level of thread safety required for the session, and possibly other MPI implementation
 specific resource and functionality requirements.  The ```errhandler``` argument specifies an error handler to invoke in the
