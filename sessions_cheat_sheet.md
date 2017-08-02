@@ -8,12 +8,12 @@ and hence do all the great things that the current MPI API allows one to do, onc
 
 The figure below illustrates the general scheme for using an MPI Session:  
 * First one creates a Session using ```MPI_Sesson_init```, 
-which returns a session handle to the application; 
-* This session handle can then be used to query the runtime using the ```MPI_Session_get_names```
+which returns a Session handle to the application; 
+* This Session handle can then be used to query the runtime using the ```MPI_Session_get_names```
 method.  This returns a NULL terminated array of strings representing names of available ```process sets```.  Currently the WG is favoring the use of URI-style format,
 e.g. ```mpi://WORLD``` being the name of the process set corresponding to ```MPI_COMM_WORLD``` (in a pre-Sessions MPI
 world).    
-* A MPI group can be instantiated from a session and one of the process set names returned from ```MPI_Session_get_names```
+* A MPI group can be instantiated from a Session handle and one of the process set names returned from ```MPI_Session_get_names```
 using the ```MPI_Group_create_from_session``` method:  
 * The application can then use the existing ```MPI_Comm_create_from_group```
 method to obtain a communicator.
