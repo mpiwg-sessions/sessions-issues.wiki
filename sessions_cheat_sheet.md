@@ -63,10 +63,10 @@ OUT MPI_Session *session)
 This function initializes a Session and returns the associated Session handle.  What is the flags argument for?
 The ```info``` argument can be used for specifying
 the level of thread safety required for the session, and possibly other MPI implementation
-specific resource and functionality requirements.  The ```errhandler``` argument specifics an error handler to invoke in the
-evnt that the Session initialization call encounters an error. Session initialization
+specific resource and functionality requirements.  The ```errhandler``` argument specifies an error handler to invoke in the
+event that the Session initialization call encounters an error. Session initialization
 is intended to be a lightweight operation.  A single process may initialize multiple sessions.  ```MPI_Session_init``` is always
-thread safe, multiple threads within an application may invoke it concurrently.
+thread safe; multiple threads within an application may invoke it concurrently.
 
 ```
 MPI_Session_finalize(
@@ -81,7 +81,7 @@ MPI_Session_get_names(
 IN MPI_Session session,
 OUT char **set_names)
 ```
-This function is used to query the runtime for available the names of available ```sets```.  The names are returned as a NULL terminated array of strings.
+This function is used to query the runtime for available the names of available ```process sets```.  The names are returned as a NULL terminated array of strings.
 The caller is responsible for freeing the returned array of strings.
 ```
 MPI_Session_get_info(
@@ -89,7 +89,7 @@ IN MPI_Session session,
 IN const char *set_name,
 OUT MPI_Info *info)
 ```
-This function is used to query properties of a specific ```set```.  The returned ```info``` object can in turn be queried with existing MPI info object query
+This function is used to query properties of a specific ```process set```.  The returned ```info``` object can in turn be queried with existing MPI info object query
 functions.
 
 ### Group and Communicator Management Functions
