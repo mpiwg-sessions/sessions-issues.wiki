@@ -99,7 +99,7 @@ IN MPI_Session session,
 IN const char *set_name,
 OUT MPI_Group *group);
 ```
-This function can be used to create an MPI group given an input Session handle and a ```set``` name.  The existing ```MPI_Comm_create_group``` function may be
+This function can be used to create an MPI group given an input Session handle and a ```set name```.  The existing ```MPI_Comm_create_group``` function may be
 subsequently used to create an MPI communicator.
 
 ```
@@ -147,7 +147,7 @@ IN MPI_Errhandler errhander,
 OUT MPI_Comm *comm)
 ```
 
-While the WG was at it, the following were also thrown in to the mx
+But wait, there's more.  While the WG was at it, the following were also thrown in to the mix
 ```
 MPI_Create_win_from_group(
 IN MPI_Group group,
@@ -170,7 +170,7 @@ IN MPI_Info info,
 IN MPI_Errhandler errhander, // do we want this?
 OUT MPI_File *file)
 ```
-Maybe all these new communicator from group functions could be added as a separate proposal.
+Maybe all these new communicator from group functions could be handled as a separate proposal.
 
 ### Additional notes
 
