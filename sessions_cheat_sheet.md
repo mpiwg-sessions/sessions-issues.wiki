@@ -81,7 +81,7 @@ MPI_Session_get_names(
 IN MPI_Session session,
 OUT char **set_names)
 ```
-This function is used to query the runtime for available the names of available ```process sets```.  The names are returned as a NULL terminated array of strings.
+This function is used to query the runtime for the names of available ```process sets```.  The names are returned as a NULL terminated array of strings.
 The caller is responsible for freeing the returned array of strings.
 ```
 MPI_Session_get_info(
