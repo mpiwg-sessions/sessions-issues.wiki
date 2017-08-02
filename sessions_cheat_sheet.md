@@ -72,7 +72,7 @@ thread safe, multiple threads within an application may invoke it concurrently.
 MPI_Session_finalize(
 INOUT MPI_Session *session)
 ```
-This function is the Session level equivalent of ```MPI_Finalize```.  It can block waiting for destruction of objects derived from the Session handle.
+This function is the Session equivalent of ```MPI_Finalize```.  It can block waiting for destruction of objects derived from the Session handle.
 Every initialized Session must be finalized using ```MPI_Session_finalize```.
 
 ### Runtime Query Functions
