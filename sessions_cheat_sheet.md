@@ -10,12 +10,9 @@ The figure below illustrates the general scheme for using an MPI Session:
 * First one creates a session using ```MPI_Sesson_init```, 
 which returns a session handle to the application; 
 * This session handle can then be used to query the runtime using the ```MPI_Session_get_names```
-method.  This returns a NULL terminated array of strings.  Currently the WG is favoring that these strings have a URI format,
+method.  This returns a NULL terminated array of strings representing names of available _process sets_.  Currently the WG is favoring that these strings have a URI format,
 e.g. ```mpi://WORLD``` being the string associated with the resources pertaining to ```MPI_COMM_WORLD``` (in a pre-Sessions MPI
-world).  
-Each one of these strings is also associated with an ```MPI_Info``` object.  This object can be retrieved using the
-```MPI_Session_get_info``` method.  The returned ```MPI_Info``` object can then be queried using pre-defined keys and existing
-MPI info query methods;  
+world).    
 * A MPI group can be instantiated from a session and one of the strings returned from ```MPI_Session_get_names```
 using the ```MPI_Group_create_from_session``` method:  
 * The application can then use the existing ```MPI_Comm_create_from_group```
@@ -63,7 +60,7 @@ IN MPI_Info info,
 IN MPI_Errhandler errhandler,
 OUT MPI_Session *session)
 ```
-This function is initializes a Session and returns the associated Session handle.  What is the flags argument for?
+This function initializes a Session and returns the associated Session handle.  What is the flags argument for?
 The ```info``` argument can be used for specifying
 the level of thread safety required for the session, and possibly other MPI implementation
 specific resource and functionality requirements.  The ```errhandler``` argument specifics an error handler to invoke in the
