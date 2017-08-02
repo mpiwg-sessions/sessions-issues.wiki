@@ -7,7 +7,7 @@ and hence do all the great things that the current MPI API allows one to do, onc
 ## General Scheme
 
 The figure below illustrates the general scheme for using an MPI Session:  
-* First one creates a session using ```MPI_Sesson_init```, 
+* First one creates a Session using ```MPI_Sesson_init```, 
 which returns a session handle to the application; 
 * This session handle can then be used to query the runtime using the ```MPI_Session_get_names```
 method.  This returns a NULL terminated array of strings representing names of available _process sets_.  Currently the WG is favoring that these strings have a URI format,
