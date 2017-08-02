@@ -11,7 +11,7 @@ The figure below illustrates the general scheme for using an MPI Session:
 which returns a session handle to the application; 
 * This session handle can then be used to query the runtime using the ```MPI_Session_get_names```
 method.  This returns a NULL terminated array of strings representing names of available _process sets_.  Currently the WG is favoring that these strings have a URI format,
-e.g. ```mpi://WORLD``` being the string associated with the process set corresponding to ```MPI_COMM_WORLD``` (in a pre-Sessions MPI
+e.g. ```mpi://WORLD``` being the name associated with the process set corresponding to ```MPI_COMM_WORLD``` (in a pre-Sessions MPI
 world).    
 * A MPI group can be instantiated from a session and one of the strings returned from ```MPI_Session_get_names```
 using the ```MPI_Group_create_from_session``` method:  
