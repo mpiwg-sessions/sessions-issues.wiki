@@ -1,4 +1,4 @@
-# MPI Sessions Cheatsheet
+# MPI Sessions Cheat Sheet
 
 This wiki gives an overview of the MPI Sessions API as currently proposed, and how to use Sessions to create communicators
 and hence do all the great things that the current MPI API allows one to do, once one has a communicator.
@@ -44,6 +44,14 @@ dependent.
 
 A process set caches key/value tuples which an application can access using ```MPI_Session_get_info```, and subsequent queries of the
 returned ```info``` object using existing MPI info object methods.  The ```size``` key is mandatory for all process sets.
+
+## Are MPI_Init and MPI_Finalize needed?
+
+This is a whole different discussion and will be written up in a separate wiki.
+
+## Starting new Processes
+
+This is also a whole different discussion and will be written up in a separate wiki.
 
 ## API in a nutshell
 
@@ -107,5 +115,71 @@ OUT MPI_Comm *comm)
 ```
 This function is proposed as an alternative way to create a MPI communicator from a MPI group.  The ```tag``` argument allows the MPI implementation to
 discriminate between potentially concurrent calls by the application to create multiple MPI communicators using the same supplied group.  The function
-also allows for an alternate ```errhandler``` to be invoked if the ```MPI_Create_comm_from_group``` method encounters an internal error.
+also allows for an alternate ```errhandler``` to be invoked if the ```MPI_Create_comm_from_group``` method encounters an internal error.  Communicators derived from a static process set will have the same local rank, regardless of the session with which the communicator is associated.
+
+Additional functions for creating communicators from MPI groups that the WG is proposing are:
+
+```
+MPI_Create_cart_comm_from_group(
+IN MPI_Group group,
+IN const char *tag,
+IN MPI_Info info,
+IN MPI_Errhandler errhander,
+IN int ndims,
+IN const int dims[],
+IN const int periods[],
+IN int reorder,
+OUT MPI_Comm *comm)
+```
+
+```
+MPI_Create_graph_comm_from_group(…)
+MPI_Create_dist_graph_comm_from_group(…)
+MPI_Create_dist_graph_adjacent_comm_from_group(…)
+```
+and
+```
+MPI_Create_intercomm_from_group(
+IN MPI_Group local_group,
+IN int local leader,
+IN MPI_Group remote_group,
+IN int remote_leader,
+IN const char *tag,
+IN MPI_Info info,
+IN MPI_Errhandler errhander,
+OUT MPI_Comm *comm)
+```
+
+While the WG was at it, the following were also thrown in to the mx
+```
+MPI_Create_win_from_group(
+IN MPI_Group group,
+IN void *base,
+IN MPI_Aint size,
+IN int disp_unit,
+IN const char *tag,
+IN MPI_Info info,
+IN MPI_Errhandler errhander, // do we want this?
+OUT MPI_Win *win)
+```
+and
+```
+MPI_Create_file_from_group(
+IN MPI_Group group,
+IN const char *filename,
+IN int amode,
+IN const char *tag, // necessary/desirable?
+IN MPI_Info info,
+IN MPI_Errhandler errhander, // do we want this?
+OUT MPI_File *file)
+```
+Maybe all these new communicator from group functions could be added as a separate proposal.
+
+### Additional notes
+
+Within a single MPI process:
+* objects derived from session A cannot be used to communicate with objects derived from session B
+* MPI cannot communicate between sessions (Send, receive, put, get, intercommunicator creation, connect/accept, etc.)
+* Cannot have requests from different sessions in a single call to the array TEST/WAIT functions
+
 
