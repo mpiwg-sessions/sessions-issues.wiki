@@ -44,7 +44,7 @@ returned ```info``` object using existing MPI info object methods.  The ```size`
 
 ## Are MPI_Init and MPI_Finalize needed?
 
-This is a whole different discussion and will be written up in a separate wiki.
+This is a whole different discussion and will be written up in a separate wiki. [Spoiler - needed: no, supported: yes.]
 
 ## Starting new Processes
 
