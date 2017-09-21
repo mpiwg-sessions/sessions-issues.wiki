@@ -1,8 +1,12 @@
 # MPI Sessions working group wiki
 
 This working group was created to continue the discussions surrounding the ideas initially presented at the February 2016 MPI Forum meeting in Chicago, IL, USA.
+
 The latest version of the slides can be found here:
 https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-12-webex.pptx
+
+A quick reference cheat sheet can be found here:
+https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
 
 The mailing list for this working group is:
 
@@ -18,6 +22,7 @@ Regular meeting time:
 
 Links:
 
+* [2017-09-20 Webex](2017-09-20-forum)
 * [2017-08-07 Webex](2017-08-07-webex)
 * [2017-07-24 Webex](2017-07-24-webex)
 * [2017-07-10 Webex](2017-07-10-webex)
