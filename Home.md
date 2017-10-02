@@ -32,8 +32,14 @@ Links:
 * [2017-03-20 Webex](2017-03-20-webex)
 * [2017-03-06 Webex](2017-03-06-webex)
 * [2017-03-01 MPI Forum meeting](2017-03-01-forum)
-* [2017-10-02 Webex](2017-10-02-webex)
 * ...many meetings where notes were not kept :frown:...
+* [2017-05-15 Webex](2017-05-15-webex)
+* [2017-06-12 Webex](2017-06-12-webex)
+* [2017-07-10 Webex](2017-07-10-webex)
+* [2017-07-24 Webex](2017-07-24-webex)
+* [2017-08-07 Webex](2017-08-07-webex)
+* [2017-09-20 MPI Forum meeting](2017-09-20-forum)
+* [2017-10-02 Webex](2017-10-02-webex)
 * [2016-12-12 Webex](2016-12-12-webex)
 * [2016-11-28 Webex](2016-11-28-webex)
 * [2016-10-31 Webex](2016-10-31-webex)
@@ -50,3 +56,4 @@ Links:
 * [2016-04-04 Webex](2016-04-04-webex)
 * [2016-03-21 Webex](2016-03-21-webex)
 * [2016-03-02 MPI Forum meeting](2016-03-02-forum)
+
