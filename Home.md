@@ -15,13 +15,14 @@ The mailing list for this working group is:
 
 Regular meeting time:
 
-* Every other Monday, starting March 21, 2016
-* 1pm US Eastern time
+* Every Monday, starting 2nd October 2017
+* 12pm US Eastern time
 * Webex link is not posted publicly
 * To obtain connection details, please [visit this web page](http://mpi-forum.epcc.ed.ac.uk/mpiwg-sessions.php).
 
 Links:
 
+* [2017-10-09 Webex](2017-10-09-webex)
 * [2017-10-02 Webex](2017-10-02-webex)
 * [2017-09-20 MPI Forum meeting](2017-09-20-forum)
 * [2017-08-07 Webex](2017-08-07-webex)
