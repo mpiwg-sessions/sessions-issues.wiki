@@ -7,6 +7,8 @@ https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-
 
 A quick reference cheat sheet can be found here:
 https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
+Note that this cheat sheet as out of date.  The WG is pursuing an alternative
+based on a reuse of content from the endpoints proposal.
 
 The mailing list for this working group is:
 
