@@ -62,7 +62,7 @@ This is also a whole different discussion and will be written up in a separate w
 MPI_Session_init(
 INOUT MPI_Flags *flags,
 IN MPI_Info info,
-IN MPI_Errhandler errhandler,
+IN MPI_Errhandler errhandler, (we need something else here since err handlers now on specific object types)
 OUT MPI_Session *session)
 ```
 This function initializes a Session and returns the associated Session handle.  The flags argument is currently thought of
