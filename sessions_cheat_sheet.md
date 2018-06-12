@@ -28,6 +28,11 @@ scheme, set names have a URI format.  Two process sets are mandated:
 mpi://WORLD
 mpi://SELF
 ```
+and maybe
+```
+mpi://UNIVERSE
+```
+
 Many additional process sets may be defined by the runtime, e.g.
 ```
 location://rack/19
