@@ -117,7 +117,7 @@ subsequently used to create an MPI communicator.
 ```
 MPI_Create_comm_from_group(
 IN MPI_Group group,
-IN const char *tag, // for matching (see next slide)
+IN const char *uri, // for matching (see next slide)
 IN MPI_Info info,
 IN MPI_Errhandler errhander,
 OUT MPI_Comm *comm)
@@ -131,7 +131,7 @@ Additional functions for creating communicators from MPI groups that the WG is p
 ```
 MPI_Create_cart_comm_from_group(
 IN MPI_Group group,
-IN const char *tag,
+IN const char *uri,
 IN MPI_Info info,
 IN MPI_Errhandler errhander,
 IN int ndims,
@@ -153,7 +153,7 @@ IN MPI_Group local_group,
 IN int local leader,
 IN MPI_Group remote_group,
 IN int remote_leader,
-IN const char *tag,
+IN const char *uri,
 IN MPI_Info info,
 IN MPI_Errhandler errhander,
 OUT MPI_Comm *comm)
@@ -166,7 +166,7 @@ IN MPI_Group group,
 IN void *base,
 IN MPI_Aint size,
 IN int disp_unit,
-IN const char *tag,
+IN const char *uri,
 IN MPI_Info info,
 IN MPI_Errhandler errhander, // do we want this?
 OUT MPI_Win *win)
@@ -177,7 +177,7 @@ MPI_Create_file_from_group(
 IN MPI_Group group,
 IN const char *filename,
 IN int amode,
-IN const char *tag, // necessary/desirable?
+IN const char *uri, // necessary/desirable?
 IN MPI_Info info,
 IN MPI_Errhandler errhander, // do we want this?
 OUT MPI_File *file)
