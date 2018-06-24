@@ -15,7 +15,7 @@ e.g. ```mpi://WORLD``` being the name of the process set corresponding to ```MPI
 world).    
 * A MPI group can be instantiated from a Session handle and one of the process set names returned from ```MPI_Session_get_names```
 using the ```MPI_Group_create_from_session``` method:  
-* The application can then use the existing ```MPI_Comm_create_from_group```
+* The application can then use the ```MPI_Comm_create_from_group```
 method to obtain a communicator.
 
 ![](https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions.png)
