@@ -188,7 +188,6 @@ Maybe all these new communicator from group functions could be handled as a sepa
 
 Within a single MPI process:
 * objects derived from Session A cannot be used to communicate with objects derived from Session B
-* MPI cannot communicate between Sessions (Send, receive, put, get, intercommunicator creation, connect/accept, etc.)
 * Cannot have requests from different Sessions in a single call to the array TEST/WAIT functions
 
 
