@@ -1,3 +1,4 @@
+# **This is a bit obsolete and needs to be updated**
 # MPI Sessions Cheat Sheet
 
 This wiki gives an overview of the MPI Sessions API as currently proposed, and how to use Sessions to create communicators
