@@ -2,8 +2,11 @@
 
 This working group was created to continue the discussions surrounding the ideas initially presented at the February 2016 MPI Forum meeting in Chicago, IL, USA.
 
-The latest version of the slides can be found here:
+The latest version of the slides (for Version 1) can be found here:
 https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-12-webex.pptx
+
+The latest version of the slides (for Version 2) can be found here:
+https://github.com/mpiwg-sessions/sessions-issues/wiki/SessionsV2-ideas.pptx
 
 A quick reference cheat sheet can be found here:
 https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
