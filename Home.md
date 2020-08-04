@@ -19,10 +19,11 @@ The mailing list for this working group is:
 
 Regular meeting time:
 
-* Every Monday, starting 2nd October 2017
-* 12pm US Eastern time
-* Webex link is not posted publicly
-* To obtain connection details, please [visit this web page](http://mpi-forum.epcc.ed.ac.uk/mpiwg-sessions.php).
+* Starting 6th Jan 2020.
+* Every Monday, 1pm US Eastern time.
+* Webex link is not posted publicly.
+* To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
+* If you get a 404 error on the connection details page, please contact the WG leader(s).
 
 Links:
 
