@@ -27,6 +27,7 @@ Regular meeting time:
 
 Links:
 
+* [2020-10-19 Webex](2020-10-19-webex)
 * [2020-10-12 Webex](2020-10-12-webex)
 * [2020-09-14 Webex](2020-09-14-webex)
 * [2020-08-31 Webex](2020-08-31-webex)
