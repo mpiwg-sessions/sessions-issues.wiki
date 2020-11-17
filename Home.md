@@ -11,6 +11,10 @@ https://github.com/mpiwg-sessions/sessions-issues/wiki/SessionsV2-ideas.pptx
 A quick reference cheat sheet can be found here:
 https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
 
+A prototype of the Sessions API is available here:
+https://github.com/hpc/ompi/tree/sessions_new
+This prototype is based off the master branch of the Open MPI implementation of MPI.
+
 
 The mailing list for this working group is:
 
