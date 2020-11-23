@@ -1865,16 +1865,16 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.85598181"
-     inkscape:cx="1804.3478"
-     inkscape:cy="875.56515"
+     inkscape:cx="2093.0784"
+     inkscape:cy="879.71861"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      inkscape:document-rotation="0"
      showgrid="false"
      inkscape:window-width="2048"
-     inkscape:window-height="1088"
+     inkscape:window-height="1115"
      inkscape:window-x="0"
-     inkscape:window-y="27"
+     inkscape:window-y="288"
      inkscape:window-maximized="1"
      showguides="true"
      inkscape:guide-bbox="true"
@@ -1887,7 +1887,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -2009,15 +2009,20 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-miterlimit:4;stroke-dasharray:none"
-       x="153.23752"
-       y="497.57751"
+       x="121.52682"
+       y="501.43497"
        id="text1483-2"
        transform="rotate(-45)"><tspan
          sodipodi:role="line"
-         x="153.23752"
-         y="497.57751"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:end;text-anchor:end;stroke:#ffffff;stroke-width:0.265;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="tspan2138">OPTIMIZATION_INFO</tspan></text>
+         x="121.52682"
+         y="501.43497"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;stroke:#ffffff;stroke-width:0.265;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="tspan2138">(OPTIMIZATION_INFO)</tspan><tspan
+         sodipodi:role="line"
+         x="121.52682"
+         y="508.57388"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;text-anchor:middle;stroke:#ffffff;stroke-width:0.265;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="tspan2323">(optional)</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.05556px;line-height:1;font-family:'Arial Black';-inkscape-font-specification:'Arial Black, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:0.264583;stroke-opacity:1"
@@ -2253,17 +2258,17 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:7.05556px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
-       x="55.519844"
-       y="275.79907"
+       x="72.314407"
+       y="276.6279"
        id="text2080"><tspan
          sodipodi:role="line"
          id="tspan2078"
-         x="55.519844"
-         y="275.79907"
+         x="72.314407"
+         y="276.6279"
          style="font-size:7.05556px;text-align:end;text-anchor:end;stroke-width:0.264583">Resource</tspan><tspan
          sodipodi:role="line"
-         x="55.519844"
-         y="282.85464"
+         x="72.314407"
+         y="283.68347"
          style="font-size:7.05556px;text-align:end;text-anchor:end;stroke-width:0.264583"
          id="tspan2082">manager</tspan></text>
     <text
