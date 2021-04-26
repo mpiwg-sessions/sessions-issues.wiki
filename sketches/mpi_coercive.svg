@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg8"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15)"
+   sodipodi:docname="mpi_coercive.svg">
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible;"
+       id="marker1207"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path1205" />
+    </marker>
+    <marker
+       style="overflow:visible;"
+       id="Arrow1Lend"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path850" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.8"
+     inkscape:cx="434.83266"
+     inkscape:cy="172.18128"
+     inkscape:document-units="mm"
+     inkscape:current-layer="g1114"
+     inkscape:document-rotation="0"
+     showgrid="false"
+     inkscape:window-width="2560"
+     inkscape:window-height="1376"
+     inkscape:window-x="1920"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1114"
+       transform="translate(2.1428186,-0.14452675)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.265;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+         d="m 51.380503,77.745855 c 0.142085,-3.173441 0,-62.407465 0,-62.407465"
+         id="path833" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.265;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#marker1207)"
+         d="M 46.482133,70.694241 H 171.18361"
+         id="path835" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="161.4838"
+         y="75.164818"
+         id="text839"><tspan
+           sodipodi:role="line"
+           id="tspan837"
+           x="161.4838"
+           y="75.164818"
+           style="stroke-width:0.264583">Time</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="53.483593"
+         y="18.32342"
+         id="text843"><tspan
+           sodipodi:role="line"
+           id="tspan841"
+           x="53.483593"
+           y="18.32342"
+           style="stroke-width:0.264583">Resources</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="67.85096"
+         y="77.395302"
+         id="text1333"><tspan
+           sodipodi:role="line"
+           id="tspan1331"
+           x="67.85096"
+           y="77.395302"
+           style="stroke-width:0.264583">now</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:0.95;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="145.34709"
+         y="51.392742"
+         id="text1341"><tspan
+           sodipodi:role="line"
+           id="tspan1339"
+           x="145.34709"
+           y="51.392742"
+           style="font-weight:bold;fill:#00ab00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Warning (coercive)</tspan><tspan
+           sodipodi:role="line"
+           x="145.34709"
+           y="54.759232"
+           style="font-weight:bold;fill:#00ab00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1369">from RM/System</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:0.95;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="150.32831"
+         y="40.373627"
+         id="text1345"><tspan
+           sodipodi:role="line"
+           id="tspan1343"
+           x="150.32831"
+           y="40.373627"
+           style="font-weight:bold;fill:#00ad00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Fault (coercive)</tspan><tspan
+           sodipodi:role="line"
+           x="150.32831"
+           y="43.740116"
+           style="font-weight:bold;fill:#00ad00;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1367">from RM/System</tspan></text>
+      <path
+         style="fill:none;stroke:#00af00;stroke-width:0.340716;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.340716, 0.681432;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 71.123125,34.372947 c 1.677455,1.410073 3.489002,2.287195 5.208766,3.5298 1.56104,1.127923 0.567689,0.821691 2.358985,1.41057 2.745708,0.902638 5.552814,1.078066 8.340799,1.078066 1.144064,0 2.293578,0.185398 3.432172,0 0.592584,-0.09649 1.160901,-0.465488 1.753028,-0.56942 1.524721,-0.267613 3.471132,-0.124876 4.977693,0.291734 0.11623,0.03213 0.200167,0.228225 0.316187,0.262398 2.249348,0.662491 4.525075,1.077259 6.763775,1.898906 1.68294,0.617665 3.34087,1.540354 4.97293,2.45 4.28556,2.388602 0.12992,0.02212 3.28442,2.43283 0.97265,0.743308 2.08846,1.0038 3.07796,1.689693 1.48746,1.031041 0.5845,0.843405 2.27222,1.44479 0.12792,0.04557 1.9733,0.44585 2.2198,0.556155 3.14901,1.40919 -3.76552,-0.624149 3.04875,1.684538 0.63965,0.216717 1.30565,0.117709 1.95144,0.276603 1.52051,0.37412 3.03153,0.994761 4.54914,1.414559 1.21045,0.334834 2.46336,0.569605 3.66943,1.080179 0.62723,0.265527 0.99932,1.693448 1.40283,2.36586 0.90586,1.509549 1.99888,2.810113 2.97921,4.170506 0.16428,0.227953 0.27646,0.555773 0.45421,0.753899 0.56748,0.632511 1.65278,1.470105 2.33593,1.704901 1.39933,0.480937 0.24707,-0.38836 0.9962,0.23334"
+         id="path1347" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="121.26384"
+         y="40.270931"
+         id="text1357"><tspan
+           sodipodi:role="line"
+           id="tspan1355"
+           x="121.26384"
+           y="40.270931"
+           style="stroke-width:0.264583">1a</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="94.914368"
+         y="50.538906"
+         id="text1361"><tspan
+           sodipodi:role="line"
+           id="tspan1359"
+           x="94.914368"
+           y="50.538906"
+           style="stroke-width:0.264583">1b</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="143.32175"
+         y="64.105682"
+         id="text1365"><tspan
+           sodipodi:role="line"
+           id="tspan1363"
+           x="143.32175"
+           y="64.105682"
+           style="font-weight:bold;fill:#009900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Cooperative</tspan><tspan
+           sodipodi:role="line"
+           x="143.32175"
+           y="68.530502"
+           style="font-weight:bold;fill:#009900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1371">from RM/System</tspan></text>
+      <path
+         style="fill:none;fill-opacity:1;stroke:#ffa700;stroke-width:0.257;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.257, 0.514;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 71.118352,34.375426 c 0.05763,-0.190636 -0.170529,-0.137758 0.172891,-0.571908 0.34342,-0.43415 1.833824,-1.339221 2.371256,-1.656647 0.537432,-0.317426 1.749285,-1.091468 2.462381,-1.394123 0.713096,-0.302655 1.787029,-0.585648 2.646194,-0.936987 0.859165,-0.351339 1.752801,-0.787639 2.67108,-0.893222 0.918278,-0.105583 3.78104,-0.09352 4.360967,0 0.579927,0.09353 0.507997,0.225465 0.976764,0.343217 0.46877,0.117752 0.699947,-2.391327 1.840811,-2.211913 1.140854,0.179413 0.303627,-3.04526 3.136422,-2.736025 2.832795,0.309235 6.930981,0.999077 8.928712,0.999077 1.99774,0 4.03061,0 4.38855,0 0.35793,0 1.25146,0.106751 2.14761,0 0.89615,-0.106751 1.95077,-0.418465 3.20719,-0.63788 1.25643,-0.219415 -0.98026,0.508829 4.32998,-0.678365 5.31026,-1.187194 0.0912,2.09705 8.65138,-3.645053 8.56015,-5.742103 8.43895,-0.0537 10.50759,-0.982932 2.06864,-0.929232 3.46788,0.745708 4.79173,0.141431 1.32385,-0.604277 0.69567,-0.201793 1.91524,-0.677214 1.21957,-0.475421 4.2832,-2.025029 5.23433,-2.498324 0.95113,-0.473295 0.10035,0.09597 0.50982,-0.180254 0.40947,-0.276229 1.57473,-1.17985 1.89341,-1.519373 0.31868,-0.339523 -0.19299,-0.05844 0.15019,-0.318574 0.34318,-0.260135 2.15942,-0.714592 2.56639,-1.151736"
+         id="path1373"
+         sodipodi:nodetypes="czzzzzzzzzzzzzzzzzzzzzzc" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:0.95;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="152.02568"
+         y="12.875714"
+         id="text1365-3"><tspan
+           sodipodi:role="line"
+           id="tspan1363-6"
+           x="152.02568"
+           y="12.875714"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Cooperative</tspan><tspan
+           sodipodi:role="line"
+           x="152.02568"
+           y="16.242205"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1371-7">from App</tspan></text>
+      <path
+         style="fill:none;stroke:#f78f00;stroke-width:0.565;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 71.118353,34.174974 24.771911,-0.07982 0.10424,-8.577477 28.071996,0.405162 -0.21686,-4.891306 26.63834,0.45355"
+         id="path1403" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:0.95;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="151.38034"
+         y="21.889198"
+         id="text1365-3-5"><tspan
+           sodipodi:role="line"
+           id="tspan1363-6-3"
+           x="151.38034"
+           y="21.889198"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Coercive</tspan><tspan
+           sodipodi:role="line"
+           x="151.38034"
+           y="25.25569"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1371-7-5">from App</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.05;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="48.965652"
+         y="32.247585"
+         id="text1435"><tspan
+           sodipodi:role="line"
+           x="48.965652"
+           y="32.247585"
+           style="text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1437">Current number</tspan><tspan
+           sodipodi:role="line"
+           x="48.965652"
+           y="35.951744"
+           style="text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1441">of resources</tspan><tspan
+           sodipodi:role="line"
+           x="48.965652"
+           y="39.655903"
+           style="text-align:end;text-anchor:end;stroke-width:0.264583"
+           id="tspan1443">for application</tspan></text>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.236414px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="M 70.718897,31.207387 V 73.709873"
+         id="path1485" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="129.43721"
+         y="58.472157"
+         id="text1489"><tspan
+           sodipodi:role="line"
+           id="tspan1487"
+           x="129.43721"
+           y="58.472157"
+           style="stroke-width:0.264583">2a</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="138.43527"
+         y="16.211903"
+         id="text1493"><tspan
+           sodipodi:role="line"
+           id="tspan1491"
+           x="138.43527"
+           y="16.211903"
+           style="stroke-width:0.264583">2a</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="124.48388"
+         y="27.189362"
+         id="text1361-6"><tspan
+           sodipodi:role="line"
+           id="tspan1359-2"
+           x="124.48388"
+           y="27.189362"
+           style="stroke-width:0.264583">1b</tspan></text>
+      <path
+         style="fill:none;stroke:#00ad00;stroke-width:0.565;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 57.032975,34.21138 H 68.04551 v 6.793579 h 82.14116"
+         id="path1537" />
+      <path
+         style="fill:none;stroke:#00b300;stroke-width:0.565;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="M 80.551549,34.063625 H 90.716254 V 47.696387 H 148.20065"
+         id="path1539" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         d="M 50.574416,34.13998 H 168.57577"
+         id="path845" />
+      <path
+         style="fill:none;stroke:#f78f00;stroke-width:0.565;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 55.011094,34.01828 10.717242,0.363443 V 54.211844 H 144.3219"
+         id="path55" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:0.95;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke:#00af00;stroke-width:0.264583;stroke-opacity:1"
+         x="103.80558"
+         y="57.754089"
+         id="text1365-3-5-3"><tspan
+           sodipodi:role="line"
+           id="tspan1363-6-3-6"
+           x="103.80558"
+           y="57.754089"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1">Coercive</tspan><tspan
+           sodipodi:role="line"
+           x="103.80558"
+           y="61.120579"
+           style="font-weight:bold;fill:#e49900;fill-opacity:1;stroke:none;stroke-width:0.264583;stroke-opacity:1"
+           id="tspan1371-7-5-7">from App</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="96.859077"
+         y="30.502644"
+         id="text922"><tspan
+           sodipodi:role="line"
+           id="tspan920"
+           x="96.859077"
+           y="30.502644"
+           style="stroke-width:0.264583">future demand, t&gt;now</tspan></text>
+      <path
+         style="fill:none;stroke:#f78f00;stroke-width:0.565;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 55.011094,34.01828 16.112031,0.354667 16.990921,-17.090788 28.111284,0.04613"
+         id="path1403-5"
+         sodipodi:nodetypes="cccc" />
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="90.015587"
+         y="15.91472"
+         id="text922-3"><tspan
+           sodipodi:role="line"
+           id="tspan920-5"
+           x="90.015587"
+           y="15.91472"
+           style="stroke-width:0.264583">critical demand, t=now</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="81.368866"
+         y="28.287687"
+         id="text922-6"><tspan
+           sodipodi:role="line"
+           id="tspan920-2"
+           x="81.368866"
+           y="28.287687"
+           style="stroke-width:0.264583">request</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="68.758675"
+         y="44.547737"
+         id="text1017"><tspan
+           sodipodi:role="line"
+           id="tspan1015"
+           x="68.758675"
+           y="44.547737"
+           style="stroke-width:0.264583">Post-mortem</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="67.867302"
+         y="57.248573"
+         id="text1017-9"><tspan
+           sodipodi:role="line"
+           id="tspan1015-1"
+           x="67.867302"
+           y="57.248573"
+           style="stroke-width:0.264583">Post-mortem</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="23.255733"
+         y="6.1452994"
+         id="text1190"><tspan
+           sodipodi:role="line"
+           id="tspan1188"
+           x="23.255733"
+           y="6.1452994"
+           style="stroke-width:0.264583">Past,</tspan><tspan
+           sodipodi:role="line"
+           x="23.255733"
+           y="10.555012"
+           style="stroke-width:0.264583"
+           id="tspan1192">Now,</tspan><tspan
+           sodipodi:role="line"
+           x="23.255733"
+           y="14.964725"
+           style="stroke-width:0.264583"
+           id="tspan1194">Future ... ?</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="44.800838"
+         y="3.7768259"
+         id="text1198"><tspan
+           sodipodi:role="line"
+           id="tspan1196"
+           x="44.800838"
+           y="3.7768259"
+           style="stroke-width:0.264583">{Past,Now,Future} x {Hard,Soft} Constraint</tspan><tspan
+           sodipodi:role="line"
+           x="44.800838"
+           y="8.1865387"
+           style="stroke-width:0.264583"
+           id="tspan1224">{Past,Critical,Future} x {Demand,Request}</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52777px;line-height:1.25;font-family:'Liberation Serif';-inkscape-font-specification:'Liberation Serif, Normal';stroke-width:0.264583"
+         x="45.134857"
+         y="7.8371162"
+         id="text1198-0"><tspan
+           sodipodi:role="line"
+           id="tspan1196-9"
+           x="45.134857"
+           y="7.8371162"
+           style="stroke-width:0.264583" /></text>
+    </g>
+  </g>
+</svg>
