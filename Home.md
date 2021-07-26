@@ -4,10 +4,7 @@ This working group was created to continue the discussions surrounding the ideas
 
 The first version of sessions is included as part of the MPI 4 Standard  - https://www.mpi-forum.org/docs/mpi-4.0/mpi40-report.pdf
 
-A prototype of the Sessions API is available here:
-https://github.com/hpc/ompi/tree/sessions_new
-
-This prototype is based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
+A prototype based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
 
 Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
 
