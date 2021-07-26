@@ -2,21 +2,17 @@
 
 This working group was created to continue the discussions surrounding the ideas initially presented at the February 2016 MPI Forum meeting in Chicago, IL, USA.
 
-The latest version of the slides (for Version 1) can be found here:
-https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-12-webex.pptx
-
-The latest version of the slides (for Version 2) can be found here:
-https://github.com/mpiwg-sessions/sessions-issues/wiki/SessionsV2-ideas.pptx
-
-A quick reference cheat sheet can be found here:
-https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
+The first version of sessions is included as part of the MPI 4 Standard  - https://www.mpi-forum.org/docs/mpi-4.0/mpi40-report.pdf
 
 A prototype of the Sessions API is available here:
 https://github.com/hpc/ompi/tree/sessions_new
-This prototype is based off the master branch of the Open MPI implementation of MPI.
-A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
-https://github.com/hppritcha/osu-microbenchmarks-sessions.  Some additional sessions tests are available here:https://github.com/hppritcha/mpi_sessions_tests
 
+This prototype is based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
+
+Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
+
+A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
+https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
 The mailing list for this working group is:
 
@@ -111,3 +107,13 @@ Links:
 * [2016-03-21 Webex](2016-03-21-webex)
 * [2016-03-02 MPI Forum meeting](2016-03-02-forum)
 
+## Historical material
+
+Old slide deckes
+
+https://github.com/mpiwg-sessions/sessions-issues/wiki/2016-12-12-webex/2016-12-12-webex.pptx
+https://github.com/mpiwg-sessions/sessions-issues/wiki/SessionsV2-ideas.pptx
+
+A somewhat dated sessions cheat sheet
+
+https://github.com/mpiwg-sessions/sessions-issues/wiki/sessions_cheat_sheet
