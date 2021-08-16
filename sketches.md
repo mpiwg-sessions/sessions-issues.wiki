@@ -11,3 +11,4 @@ These are just a set of sketches for further discussion
 * [graph_ver2.svg](sketches/graph_ver2.svg)
 * [three_sets_and_intersections.pdf](sketches/three_sets_and_intersections.pdf)
 * [three_sets_and_intersections.svg](sketches/three_sets_and_intersections.svg)
+* [flow diagrams](sketches/state_transisions_08_09_21.pdf)

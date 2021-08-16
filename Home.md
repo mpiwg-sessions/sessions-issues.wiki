@@ -11,6 +11,8 @@ Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/m
 A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
 https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
+Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
+
 The mailing list for this working group is:
 
 * [Mailing archives](http://lists.mpi-forum.org/pipermail/mpiwg-sessions/)
