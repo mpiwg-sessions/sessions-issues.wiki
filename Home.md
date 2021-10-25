@@ -4,6 +4,12 @@ This working group was created to continue the discussions surrounding the ideas
 
 The first version of sessions is included as part of the MPI 4 Standard  - https://www.mpi-forum.org/docs/mpi-4.0/mpi40-report.pdf
 
+Current working documents are at
+
+* https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
+* https://miro.com/app/board/o9J_l_Rxe9Q=/
+* If you get a 404 error on the connection details page, please contact the WG leader(s).
+
 A prototype based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
 
 Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
@@ -22,7 +28,7 @@ Regular meeting time:
 
 * Starting 6th Jan 2020.
 * Every Monday, 1pm US Eastern time.
-* Webex link is not posted publicly.
+* Zoom link is not posted publicly.
 * To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 
