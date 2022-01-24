@@ -10,6 +10,10 @@ Current working documents are at
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 
+Related links
+
+* www.martin-schreiber.info/pub/tmp/2022_01_11_dominik_huber_dynamic_sessions_interface_annotated.pdf
+
 A prototype based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
 
 Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
