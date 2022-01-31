@@ -38,7 +38,8 @@ Regular meeting time:
 
 Links:
 
-* [2022-01-10 Webex](2022-01-24-webex)
+* [2022-01-31 Webex w FT WG](2022-01-31-webex-j-ftwg.md)
+* [2022-01-24 Webex](2022-01-24-webex)
 * [2022-01-10 Webex](2022-01-10-webex)
 * [2022-01-03 Webex w FT WG]( 2022-01-03-webex-j-ftwg)
 * [2021-11-08 Webex w FT WG]( 2021-11-08-webex-j-ftwg)
