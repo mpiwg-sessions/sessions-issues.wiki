@@ -44,6 +44,8 @@ No pull request opened yet for this issue
 	- google elastic deep learning
 	- https://eng.uber.com/horovod-ray/
 	- https://horovod.readthedocs.io/en/stable/elastic_include.html
+* Dask task framework
+	- https://github.com/dask/dask-mpi/issues/25
 
 ## Historical material
 
