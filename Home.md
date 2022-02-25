@@ -36,6 +36,8 @@ Regular meeting time:
 * To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 
+MPI Forum WG sessions
+
 Links:
 
 * [2022-02-14 Webex w FT WG](2022-02-14-webex-j-ftwg)
