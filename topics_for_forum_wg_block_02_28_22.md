@@ -12,11 +12,11 @@ Related links
 ## Open Issues form MPI 4.1
 
 * https://github.com/mpi-forum/mpi-issues/issues/511
-- https://github.com/mpi-forum/mpi-standard/pull/610
-- https://github.com/mpi-forum/mpi-standard/pull/644
+	- https://github.com/mpi-forum/mpi-standard/pull/610
+	- https://github.com/mpi-forum/mpi-standard/pull/644
 
 * https://github.com/mpi-forum/mpi-issues/issues/534
-- https://github.com/mpi-forum/mpi-standard/pull/651
+	- https://github.com/mpi-forum/mpi-standard/pull/651
 
 
 * https://github.com/mpi-forum/mpi-issues/issues/535
