@@ -38,6 +38,8 @@ Regular meeting time:
 
 MPI Forum WG sessions
 
+* [2022-02-28 MPI Forum](topics_for_forum_wg_block_02_28_22)
+
 Links:
 
 * [2022-02-14 Webex w FT WG](2022-02-14-webex-j-ftwg)
