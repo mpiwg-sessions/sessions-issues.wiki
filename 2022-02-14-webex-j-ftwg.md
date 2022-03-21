@@ -28,7 +28,7 @@ Howard just pointed people to this issue and associated PRs.  More for informati
 
 ###  Reinit+sessions,
 
-Ignacio not ready yet to present so will leave for tw weaks from now.
+Ignacio not ready yet to present so will leave for two weaks from now.
 
 ## TODOS
 
