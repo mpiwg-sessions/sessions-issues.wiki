@@ -32,9 +32,6 @@ names used to create the group are different.  Dan argues that this kind of "dea
 The skipping of versions is what could be causing problems.  Example of comm from group where the process set
 names used to create the group are different.  Dan argues that this kind of "deadlock" would be detectable.  
 
-The skipping of versions is what could be causing problems.  Example of comm from group where the process set
-names used to create the group are different.  Dan argues that this kind of "deadlock" would be detectable.  
-
 The skipping of versions is what introduces complexity here.  Some process for example are using version 3 of 
 a process set name to get to a communicator, but some processes were busy doing something else then query the
 runtime and get version 5.  Maybe mandate that process sets using versions will be created in order 1,2,...?
