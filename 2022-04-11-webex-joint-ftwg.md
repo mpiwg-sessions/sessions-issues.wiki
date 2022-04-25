@@ -21,7 +21,6 @@ Aurelian has a markup example.  This gets back to the version mismatch problem. 
 Martin Schreiber - MPI pset sync idea - which is allowed to also remove psets for an MPI process.
 
 
-
 Snapshot of chat:
 
 11:29:07 From Martin Schreiber to Everyone:
