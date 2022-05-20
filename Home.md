@@ -14,7 +14,7 @@ Related links
 
 * www.martin-schreiber.info/pub/tmp/2022_01_11_dominik_huber_dynamic_sessions_interface_annotated.pdf
 
-A prototype based off the master branch of the Open MPI implementation of MPI is available in this pull request open - https://github.com/open-mpi/ompi/pull/9097
+Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and will be available in the upcoming Open MPI 5.0.0 release.
 
 Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
 
