@@ -34,8 +34,21 @@ In the most recent WG meetings, the focus has been on what should be the behavio
 
 Still being debated whether or not to hide versioning from the application or not.
 
-
 ## Notes
+
+Discuss bypass of group creation function. Wesley had a question about this.  Howard says it would have the semantics of MPI\_Comm\_create\_from\_group but not need a group argument.  Dan brings up question of whether or not pset versions should be updated even if nothing changed.  Example of intersection of ocean with atmosphere where ocean pset may have been updated but not atmos.  What should be the "version number" of the derived communicator.
+
+Fence operation on a session to update psets internally.  Problems of non-locality and synchronization out of context.
+
+Hash discussion for detecting a problem in MPI\_Comm\_create\_from\_group, this would avoid issues with versions and group construction, but would this work?  We need something else it seems.
+
+Dan asks about this from the implementers perspective.  Could this be caught?  snapshot algorithm - but this would not work for non-blocking operations.
+
+Back to the tag argument as a way out of the problem.  Number of times MPI\_Comm\_create\_from\_group called by a process set?  Combine with version + nth call.  Back to a GUID/hash (or full string of pset name + version number) hidden inside the implementation approach - topic for a research paper.  Discuss the czar approach taken by TUM researchers.  Martin Schulz mentions the add proc,del proc, add proc, del proc example
+
+Some general discussions of scalability.  Aurelian describes PMIx global key/value store abstraction.
+
+Back to provenance of sets - Aurelian says if we can solve this we can avoid a exposing a lot of this complexity to the user.  The trying MPI\_Comm\_from\_group until it succeeds.  This doesn't require uniform or non-uniform error return.
 
 ## Historical material
 
