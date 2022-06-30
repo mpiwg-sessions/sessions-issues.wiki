@@ -22,6 +22,7 @@ A version of the OSU benchmarks which includes sessions variants of some of the 
 https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
 Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
+Proposed [additions](dynamic_session_interface_summary.txt) to sessions interfaces to support dynamic process sets.
 
 The mailing list for this working group is:
 
