@@ -16,7 +16,7 @@ Current working documents are at
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
-* Extensions to better support dynamic resource management:
+* Additions to Sessions API  to better support dynamic resource management currently being discussed:
   * [presentation by Dominik humber](dynamic_sessions_interface_08_01_22.pdf)
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 
