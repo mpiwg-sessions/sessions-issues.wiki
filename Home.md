@@ -4,6 +4,13 @@ This working group was created to continue the discussions surrounding the ideas
 
 The first version of sessions is included as part of the MPI 4 Standard  - https://www.mpi-forum.org/docs/mpi-4.0/mpi40-report.pdf
 
+Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and will be available in the upcoming Open MPI 5.0.0 release.
+
+Some unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
+
+A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
+https://github.com/hppritcha/osu-microbenchmarks-sessions.  
+
 Current working documents are at
 
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
@@ -13,19 +20,7 @@ Current working documents are at
   * [presentation by Dominik humber](dynamic_sessions_interface_08_01_22.pdf)
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 
-Related links
-
-* www.martin-schreiber.info/pub/tmp/2022_01_11_dominik_huber_dynamic_sessions_interface_annotated.pdf
-
-Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and will be available in the upcoming Open MPI 5.0.0 release.
-
-Unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
-
-A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
-https://github.com/hppritcha/osu-microbenchmarks-sessions.  
-
 Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
-
 
 The mailing list for this working group is:
 
