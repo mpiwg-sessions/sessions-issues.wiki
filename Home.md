@@ -9,6 +9,9 @@ Current working documents are at
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
+* Extensions to better support dynamic resource management:
+  * [presentation by Dominik humber](dynamic_sessions_interface_08_01_22.pdf)
+  * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 
 Related links
 
@@ -23,7 +26,6 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
 
-Proposed [additions](dynamic_session_interface_summary.txt) to sessions interfaces to support dynamic process sets.
 
 The mailing list for this working group is:
 
@@ -149,6 +151,10 @@ Links:
 * [2016-04-04 Webex](2016-04-04-webex)
 * [2016-03-21 Webex](2016-03-21-webex)
 * [2016-03-02 MPI Forum meeting](2016-03-02-forum)
+
+## Older but not historic material
+
+Proposed [additions](dynamic_session_interface_summary.txt) to sessions interfaces to support dynamic process sets.
 
 ## Historical material
 
