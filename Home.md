@@ -42,6 +42,7 @@ MPI Forum WG sessions
 
 Links:
 
+* [2022-09-12 Webex w FT WG](2022-09-12-webex-joint-ftwg)
 * [2022-08-29 Webex w FT WG](2022-08-29-webex-joint-ftwg)
 * [2022-08-15 Webex w FT WG](2022-08-15-webex-joint-ftwg)
 * [2022-08-01 Webex w FT WG](2022-08-01-webex-joint-ftwg)
