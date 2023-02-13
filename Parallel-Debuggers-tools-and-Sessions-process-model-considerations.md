@@ -18,4 +18,8 @@ _Some application developers they want to have the parallel debugger to stop whe
 
 b. Utilize the "stop in app" support by passing that attribute to the PMIx group construct operation. This would generate an event notifying a debugger that the app has paused during MPI "sessions init" or some other designated location after completing group construction. Remember, "stop in app" takes a string "tag" so the MPI library can not only look for the attribute, but also check the "tag" to know where to stop. The attribute/tag is included in the debugger notification as well as returned to each group member in the "group complete" info array. Debugger notification takes place once all processes indicate that they have reached the assigned location (mechanism identical to "stop in app" when spawning processes).
 
+_this approach may be usable with MPI_Comm_create_from_group and would not involve changes to PMIx.  Somewhat like a specialized version of the debugger support in MPI\_Init now.  For the general case of non-blocking group construct or the invite/join model more work is need at the PMIx level._
+
+_Note all these considerations are dependent on debuggers making use of the PMIx tools interface._
+
 Implementation of this support is pretty simple and can be made available in PMIx v5, due out this spring. Please feel free to provide comments/suggestions - none of this is in concrete!
