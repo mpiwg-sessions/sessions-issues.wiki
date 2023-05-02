@@ -21,6 +21,7 @@ Current working documents are at
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 
 Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
+A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 
 The mailing list for this working group is:
 
