@@ -17,10 +17,11 @@ Current working documents are at
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 * Additions to Sessions API  to better support dynamic resource management currently being discussed:
-  * [presentation by Dominik humber](dynamic_sessions_interface_08_01_22.pdf)
+  * [presentation by Dominik Huber](dynamic_sessions_interface_08_01_22.pdf)
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 
 Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
+
 A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 
 The mailing list for this working group is:
