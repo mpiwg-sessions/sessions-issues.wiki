@@ -4,7 +4,7 @@ This working group was created to continue the discussions surrounding the ideas
 
 The first version of sessions is included as part of the MPI 4 Standard  - https://www.mpi-forum.org/docs/mpi-4.0/mpi40-report.pdf
 
-Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and will be available in the upcoming Open MPI 5.0.0 release.
+Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and in the Open MPI 5.0.0 release.
 
 Some unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
 
