@@ -13,6 +13,10 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 Current working documents are at
 
+* [Sessions and reinit](sessions_reinit.pdf)
+
+Older documents:
+
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
