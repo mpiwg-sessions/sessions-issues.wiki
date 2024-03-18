@@ -18,6 +18,31 @@ We left off at whether introduction of a "global state" ability to specify a MPI
 
 * [ULFM slice number one PR](https://github.com/mpi-forum/mpi-standard/pull/947)
 
+```c
+// general high-level optimistic application
+void main() {
+    
+     MPI_Session session;
+     MPI_Session_Init(MPI_INFO_NULL, MPI_ERRORS_ARE_FATAL, &session);
+     MPI_Group group;
+     MPI_Group_from_session_pset(session, "mpi://world", &group);
+     MPI_Comm comm;
+     MPI_Comm_create_from_group(group, &comm);
+    
+     ret = do_stuff_with_comm(comm);
+    
+     if (MPI_SUCCESS == ret) {
+           MPI_Comm_disconnect(&comm);
+           MPI_Session_Finalize(&session);
+           break;
+          
+     } else {
+           panic();
+          
+     }
+}
+```
+
 ## Dynamic Process Sets (maybe)
 
 ## Notes
