@@ -88,7 +88,7 @@ void main() {
  
 ```
 
-There has been discussion (emails) about how difficult it will be to implement a fail-stop aware  MPI\_Comm\_create\_from\_group.
+There has been discussion (emails) about challenges in implementing a fail-stop aware  MPI\_Comm\_create\_from\_group.
  
 ## Dynamic Process Sets (maybe)
 
