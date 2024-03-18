@@ -5,8 +5,9 @@
 To be read later this week:
 
 * groups: relax restriction on pset name provenance (second vote and no-no vote)
-        - https://github.com/mpi-forum/mpi-issues/issues/811
-	- https://github.com/mpi-forum/mpi-standard/pull/938
+
+ - https://github.com/mpi-forum/mpi-issues/issues/811
+ - https://github.com/mpi-forum/mpi-standard/pull/938
 
 ## Sessions and Reinit
 
