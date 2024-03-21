@@ -107,7 +107,7 @@ Need for app specific thread synchronization was discussed.
 There was also discussion of invocation of MPI\_Test\_failure implicitly sets global MPI\_ERRORS\_REINIT.
 Or maybe make this done by resurrecting MPI\_Reinit but for a new purpose?
 
-[link to a few pptx slides from WG discussion](Sessions_FT WG MPI Forum 3_24.pptx)
+[link to a few slides from WG discussion](Sessions_FT_WG_MPI_Forum_3_24.pdf)
 
 ## Material from recent MPI forum WG discussions
 
