@@ -95,6 +95,20 @@ There has been discussion (emails) about challenges in implementing a process fa
 
 ## Notes
 
+Some random notes Howard made while trying to drive.  Some are captured in the pptx below.
+Note the meeting was not recorded.
+
+There was some discussion about how how/if to support nesting of error handlers if app is using a 
+MPI\_ERRORS\_INIT as the global error handler.  Dan suggested use of MPI\_Comm\_run\_errhandler as one approach.
+
+Joseph brought up how the example codes that check for MPI\_ERR\_REINIT but in a possibly multi-threaded region.  
+Need for app specific thread synchronization was discussed.
+
+There was also discussion of invocation of MPI\_Test\_failure implicitly sets global MPI\_ERRORS\_REINIT.
+Or maybe make this done by resurrecting MPI\_Reinit but for a new purpose?
+
+[link to a few pptx slides from WG discussion](Sessions_FT WG MPI Forum 3_24.pptx)
+
 ## Material from recent MPI forum WG discussions
 
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
