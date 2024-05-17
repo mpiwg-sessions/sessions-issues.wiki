@@ -14,6 +14,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 Current working documents are at
 
 * [Sessions and reinit](sessions_reinit.pdf)
+* [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
 
 Older documents:
 
