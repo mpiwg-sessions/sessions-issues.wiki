@@ -11,7 +11,7 @@ Some unit tests are available at https://github.com/open-mpi/ompi-tests-public/t
 A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
 https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
-Current working documents are at
+Current working documents/presentations  are at
 
 * [Sessions and reinit](sessions_reinit.pdf)
 * [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
