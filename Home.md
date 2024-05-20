@@ -14,6 +14,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 Current working documents/presentations  are at
 
 * [Sessions and reinit](sessions_reinit.pdf)
+* A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 * [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
 
 Older documents:
@@ -24,10 +25,7 @@ Older documents:
 * Additions to Sessions API  to better support dynamic resource management currently being discussed:
   * [presentation by Dominik Huber](dynamic_sessions_interface_08_01_22.pdf)
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
-
-Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
-
-A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
+* Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
 
 The mailing list for this working group is:
 
