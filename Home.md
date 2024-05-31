@@ -20,6 +20,11 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 * To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 
+## Mailing list info
+
+* [Mailing archives](http://lists.mpi-forum.org/pipermail/mpiwg-sessions/)
+* [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo/mpiwg-sessions)
+
 
 ## Current working documents/presentations
 
@@ -36,11 +41,6 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
   * [presentation by Dominik Huber](dynamic_sessions_interface_08_01_22.pdf)
   * code examples for [version 1](dynamic_mpi_sessions_interface_version1.c) and [version 2](dynamic_mpi_sessions_interface_version2.c) from the above proposal
 * Various diagrams can be found in the [sketches](https://github.com/mpiwg-sessions/sessions-issues/wiki/sketches) folder.
-
-The mailing list for this working group is:
-
-* [Mailing archives](http://lists.mpi-forum.org/pipermail/mpiwg-sessions/)
-* [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo/mpiwg-sessions)
 
 ## MPI Forum WG sessions
 
