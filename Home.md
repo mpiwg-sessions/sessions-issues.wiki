@@ -12,13 +12,22 @@ of sessions test written using the MPI4PY variant of MPI.
 A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
 https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
-Current working documents/presentations are at
+## Regular meeting info
+
+* Starting 6th Jan 2020.
+* Every Monday, 1pm US Eastern time.
+* Webex link is not posted publicly.
+* To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
+* If you get a 404 error on the connection details page, please contact the WG leader(s).
+
+
+## Current working documents/presentations
 
 * [Sessions and reinit](sessions_reinit.pdf)
 * A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 * [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
 
-Older documents:
+## Older documents
 
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
 * https://miro.com/app/board/o9J_l_Rxe9Q=/
@@ -33,21 +42,13 @@ The mailing list for this working group is:
 * [Mailing archives](http://lists.mpi-forum.org/pipermail/mpiwg-sessions/)
 * [Subscribe / unsubscribe](http://lists.mpi-forum.org/mailman/listinfo/mpiwg-sessions)
 
-Regular meeting time:
-
-* Starting 6th Jan 2020.
-* Every Monday, 1pm US Eastern time.
-* Zoom link is not posted publicly.
-* To obtain connection details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
-* If you get a 404 error on the connection details page, please contact the WG leader(s).
-
-MPI Forum WG sessions
+## MPI Forum WG sessions
 
 * [2024-03-18 MPI Forum](topics_for_forum_wg_block_03_18_24)
 * [2022-05-23 MPI Forum](topics_for_forum_wg_block_05_23_22)
 * [2022-02-28 MPI Forum](topics_for_forum_wg_block_02_28_22)
 
-Links:
+## Meeting notes
 
 * [2024-05-20 Webex](2024-05-20-webex)
 * [2024-05-06 Webex](2024-05-06-webex)
