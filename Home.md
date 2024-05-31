@@ -32,6 +32,12 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 * A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 * [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
 
+## Recent Publications by team members relevant to Sessions
+
+* [A Case Study on PMIx-Usage for Dynamic Resource Management - Huber et al.](https://link.springer.com/chapter/10.1007/978-3-031-40843-4_4)
+* [Towards Dynamic Resource Management with MPI Sessions and PMIx - Huber et al.](https://dl.acm.org/doi/10.1145/3555819.3555856)
+* [Design Principles of Dynamic Resource Management for High-Performance Parallel Programming Models - Huber et al.](https://arxiv.org/abs/2403.17107)
+
 ## Older documents
 
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
