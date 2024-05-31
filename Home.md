@@ -6,12 +6,13 @@ The first version of sessions is included as part of the MPI 4 Standard  - https
 
 Sessions functionality as defined in the MPI 4.0 standard is available in the MPICH 4 release stream, and in the Open MPI 5.0.0 release.
 
-Some unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.
+Some unit tests are available at https://github.com/open-mpi/ompi-tests-public/tree/master/sessions.  The [mpi4py](https://github.com/mpi4py/mpi4py) also contains a number
+of sessions test written using the MPI4PY variant of MPI.
 
 A version of the OSU benchmarks which includes sessions variants of some of the tests is available here:
 https://github.com/hppritcha/osu-microbenchmarks-sessions.  
 
-Current working documents/presentations  are at
+Current working documents/presentations are at
 
 * [Sessions and reinit](sessions_reinit.pdf)
 * A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
