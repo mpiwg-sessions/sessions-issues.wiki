@@ -38,6 +38,12 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 * [Towards Dynamic Resource Management with MPI Sessions and PMIx - Huber et al.](https://dl.acm.org/doi/10.1145/3555819.3555856)
 * [Design Principles of Dynamic Resource Management for High-Performance Parallel Programming Models - Huber et al.](https://arxiv.org/abs/2403.17107)
 
+## Some current topics for MPI 5.0
+
+* local variant of MPI\_Session\_finalize - see https://github.com/mpiwg-sessions/sessions-issues/issues/23
+* Process sets - what exactly are these - see https://github.com/mpiwg-sessions/sessions-issues/issues/24
+
+
 ## Older documents
 
 * https://drive.google.com/drive/folders/1NLAMZtH5B3bVSnWk-ZxM9FhCJesZ92rL
