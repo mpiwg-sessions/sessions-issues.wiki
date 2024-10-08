@@ -55,13 +55,13 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## MPI Forum WG sessions
 
-* [2024-03-18 MPI Forum](topics_for_forum_wg_block_03_18_24)
+* [2024-03-18 MPI Forum](topics_for_forum_wg_block_03_18_24) 
 * [2022-05-23 MPI Forum](topics_for_forum_wg_block_05_23_22)
 * [2022-02-28 MPI Forum](topics_for_forum_wg_block_02_28_22)
 
 ## Meeting notes
 
-* [2024-10-08 Webex](2024-10-08-webex)
+* [2024-10-08 Webex](2024-10-08-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/tLJQ0pYZHVG8zZUgi5XyY8LlMY-9xc3OTgXexBKLOjwvS3vZDQDsvcQ11q_kx-mF.AcBUQdrqHmi7gCzr__;!!Bt8fGhp8LhKGRg!EPV0IAhH7UkO9DlUbiH4ejj6TbBTKNDaCcB-7-ToaskQwqqTZW5LWipWO8wOc71q1jBwIvZXL-15NmxudQ$)
 * [2024-08-26 Webex](2024-08-26-webex)
 * [2024-07-29 Webex](2024-07-29-webex)
 * [2024-07-01 Webex](2024-07-01-webex)
