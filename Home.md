@@ -63,7 +63,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 * [2024-10-08 Webex](2024-10-08-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/tLJQ0pYZHVG8zZUgi5XyY8LlMY-9xc3OTgXexBKLOjwvS3vZDQDsvcQ11q_kx-mF.AcBUQdrqHmi7gCzr__;!!Bt8fGhp8LhKGRg!EPV0IAhH7UkO9DlUbiH4ejj6TbBTKNDaCcB-7-ToaskQwqqTZW5LWipWO8wOc71q1jBwIvZXL-15NmxudQ$)
 * [2024-08-26 Webex](2024-08-26-webex)
-* [2024-07-29 Webex](2024-07-29-webex)
+* [2024-07-29 Webex](2024-07-29-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/PxMg4VFx0h5BoYIWmdVcKLKDjVhTyXapjeLYqakec1U-8VAtZcMfXEwqVF-NUdg.9ODC4SqgsbuHKmSk__;!!Bt8fGhp8LhKGRg!AMh9KUE_l63F21rBtFpcc-UgBCFNIFpbEqsA1_lv23Utbpv4FIZlD05WChlqyOIJSswMYqoKg0_9f59N6fUWFg$ )
 * [2024-07-01 Webex](2024-07-01-webex)
 * [2024-07-01 Webex](2024-07-01-webex)
 * [2024-05-20 Webex](2024-05-20-webex)
