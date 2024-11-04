@@ -61,6 +61,8 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Meeting notes
 
+* [2024-11-04 Webex](2024-11-04-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/fvW3pZV1aBlvG1GPZ5BixpM7gBpej688o5l4jq5cOf--MCt7dHhTM0AziyKoAvc.ViGMALTx440HaPR6__;!!Bt8fGhp8LhKGRg!DfO9ZgZyVncAH4tY7jS_zbDM9QDj42k8y6FTUNge6gBc5FUXLpZ6nJpbjp03u__rsO7EyLSmb0SfGxdGROnaJg$)
+* [2024-21-04 Webex](2024-10-21-webex)
 * [2024-10-08 Webex](2024-10-08-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/tLJQ0pYZHVG8zZUgi5XyY8LlMY-9xc3OTgXexBKLOjwvS3vZDQDsvcQ11q_kx-mF.AcBUQdrqHmi7gCzr__;!!Bt8fGhp8LhKGRg!EPV0IAhH7UkO9DlUbiH4ejj6TbBTKNDaCcB-7-ToaskQwqqTZW5LWipWO8wOc71q1jBwIvZXL-15NmxudQ$)
 * [2024-08-26 Webex](2024-08-26-webex)
 * [2024-07-29 Webex](2024-07-29-webex) - [audio](https://urldefense.com/v3/__https://tennessee.zoom.us/rec/share/PxMg4VFx0h5BoYIWmdVcKLKDjVhTyXapjeLYqakec1U-8VAtZcMfXEwqVF-NUdg.9ODC4SqgsbuHKmSk__;!!Bt8fGhp8LhKGRg!AMh9KUE_l63F21rBtFpcc-UgBCFNIFpbEqsA1_lv23Utbpv4FIZlD05WChlqyOIJSswMYqoKg0_9f59N6fUWFg$ )
