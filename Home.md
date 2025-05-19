@@ -59,7 +59,8 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Meeting notes
 
-* [2025-05-19 Webex](2025-05-19-webex) - [recording]()
+* [2025-05-19 Webex](2025-05-19-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/yIcEsE67JKcqyAufQZg3dKGiaTpdD9uoWlDUmcLrv0hwR2YaWZmXUndQnzPiTVvM.Rde278emtfZhuZjD?startTime=1747659648000
+Passcode: D&?Ju?^6)
 * [2025-05-05 Webex](2025-05-05-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/bIvf_3GjRMTpd9JSArMql0ufJ3hzutQ1jmrOhUfbyteSTf0WtuRaPLfOQMpezHOe.qN4kvJ4b-MVA9hpt)
 * [2025-04-07 Webex](2025-04-07-webex)
 * [2025-03-24 Webex](2025-03-24-webex)
