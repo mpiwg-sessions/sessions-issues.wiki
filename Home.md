@@ -58,6 +58,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 * [2022-02-28 MPI Forum](topics_for_forum_wg_block_02_28_22)
 
 ## Meeting notes
+* [2025-09-08 Webex](2025-09-22-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/rpwxmE8zsPM37WgGW74km_zRzJ7EPryygHbXOXyak0qL2UFZFwDliOeDK3cnQI6y.4IxMbvhMVpJsR61E)
 * [2025-09-08 Webex](2025-09-08-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/qst9nPAlJywdB3MoPNE0i2tYfrGa4sOgzTwwfAk6hoJtEIluqhPprD7QAZ7x4cSf._c3rtDKecv3hxtWH)
 * [2025-08-25 Webex](2025-08-25-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/31lhRoFVz_k5bO1e31jmuFUhWWJYbfVluxON8AY44uVPHY6Mt_qC715Ooi03RXzI.KjjU_X9-q2jUsOF_?startTime=1756126669000)
 * [2025-07-21 Webex](2025-07-21-webex) - [recording](https://tum-conf.zoom-x.de/rec/share/8Rks3w5h8sGqRhmlDumADt7x_PgC4CngwTMwt-YOjf897twEkmZ2qRCqFG29Ntln.LZZrCw1RdOQOqAcW)
