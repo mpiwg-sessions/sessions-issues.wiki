@@ -33,6 +33,8 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Recent Publications by team members relevant to Sessions
 
+* [Dynamic Resource Management in HPC Systems using Dynamic Processes with PSets - Huber et al.](https://www.martin-schreiber.info/data/publications/2025_huber_et_al_drm_in_hpc_with_psets.pdf)
+* [Bridging the Gap Between Genericity and Programmability of Dynamic Resources in HPC - Huber et al.](https://ieeexplore.ieee.org/document/11018304)
 * [A Case Study on PMIx-Usage for Dynamic Resource Management - Huber et al.](https://link.springer.com/chapter/10.1007/978-3-031-40843-4_4)
 * [Towards Dynamic Resource Management with MPI Sessions and PMIx - Huber et al.](https://dl.acm.org/doi/10.1145/3555819.3555856)
 * [Design Principles of Dynamic Resource Management for High-Performance Parallel Programming Models - Huber et al.](https://arxiv.org/abs/2403.17107)
