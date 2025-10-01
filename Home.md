@@ -55,6 +55,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## MPI Forum WG sessions
 
+* [2025-10-01 MPI Forum](topics_for_forum_wg_block_10_01_25) 
 * [2024-03-18 MPI Forum](topics_for_forum_wg_block_03_18_24) 
 * [2022-05-23 MPI Forum](topics_for_forum_wg_block_05_23_22)
 * [2022-02-28 MPI Forum](topics_for_forum_wg_block_02_28_22)
