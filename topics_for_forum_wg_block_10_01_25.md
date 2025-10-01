@@ -1,7 +1,7 @@
 # Topics for Sessions WG time block at MPI Forum 10/1/25
 
 ## Sessions interoperability with Tools
-- simple way to link sessions with other MPI objects (how about MPI\_Session\_from\_group)
+- simple way to link sessions with other MPI objects (how about MPI\_Session\_from\_group, MPI\_Session\_set(get)\_name)?  Or session attribtues?
 - Bill brings up his slides from the day before.
 - Mini review of QMPI.  Prototypes leverage init constructor run when a shared library is dlopen'd.
 - how to id a session at the tools level.
