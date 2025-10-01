@@ -6,7 +6,7 @@
 - Mini review of QMPI.  Prototypes leverage init constructor run when a shared library is dlopen'd.
 - Bill's presentation we are going off of is at https://docs.google.com/presentation/d/1sCzyOGKlvdl48xy8Wjs6zHxfU8oYxeXsWI8GNjN7m5I/edit?slide=id.g37f2ee73616_0_10#slide=id.g37f2ee73616_0_10
 - Hui notes that the QMPI\_Context call could be modified to provided more explicitly session handles, etc.
-- PR for the QMPI is at https://github.com/mpi-forum/mpi-issues/issues/638
+- Issue for the QMPI is at https://github.com/mpi-forum/mpi-issues/issues/638
 ## Dynamic process sets and Tools
 Did not have time/need to discuss that.
 ## Followup on sessions attributes
