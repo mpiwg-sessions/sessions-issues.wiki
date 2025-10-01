@@ -7,5 +7,6 @@
 - Bill's presentation we are going off of is at https://docs.google.com/presentation/d/1sCzyOGKlvdl48xy8Wjs6zHxfU8oYxeXsWI8GNjN7m5I/edit?slide=id.g37f2ee73616_0_10#slide=id.g37f2ee73616_0_10
 ## Dynamic process sets and Tools
 ## Followup on sessions attributes
+okay sounds like we should add these now that we have several use cases including the QMPI one.
 ## Small reorg of WG
 
