@@ -15,3 +15,4 @@ okay sounds like we should add these now that we have several use cases includin
 Skip as only two regular attendees called in.
 ## Follow-up
 Consensus was to have a follow-up meeting for the tools and sessions WG to sync up.  Ideally prior to the next MPI Forum in December.
+Should sessions isolation concept influence how tools (QMPI in particular) are architected?  Seems that tools may want the opposite of this isolation concept.  We should discuss this at our joint meeting.
