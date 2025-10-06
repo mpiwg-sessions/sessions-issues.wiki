@@ -13,4 +13,5 @@ Did not have time/need to discuss that.
 okay sounds like we should add these now that we have several use cases including the QMPI one.
 ## Small reorg of WG
 Skip as only two regular attendees called in.
-
+## Follow-up
+Consensus was to have a follow-up meeting for the tools and sessions WG to sync up.  Ideally prior to the next MPI Forum in December.
