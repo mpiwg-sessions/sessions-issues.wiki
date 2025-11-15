@@ -27,9 +27,11 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Current working documents/presentations
 
+* [SC 25 MPI BOF](mpi-bof-sc2025.pptx)
 * [Sessions and reinit](sessions_reinit.pdf)
 * A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
 * [ParTec presentation on another approach for reinitialization of sessions](MPI_Forum_Session_WG_ParaStation_MPI_Malleability_Extensions_2024_May_6.pdf)
+* [SC 24 MPI BOF](mpi-bof-sc2024.pptx)
 
 ## Recent Publications by team members relevant to Sessions
 
