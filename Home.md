@@ -44,7 +44,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 ## Some current topics for MPI 6.0
 
 * local variant of MPI\_Session\_finalize - see https://github.com/mpiwg-sessions/sessions-issues/issues/23
-* Sessions-friendly spawn
+* Sessions-friendly spawn - see https://github.com/mpiwg-sessions/mpi-standard/commits/pr-sessions-spawn
 * Dynamic PSets mechanism
 * Updated publish/lookup functionality
 
