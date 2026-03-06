@@ -14,8 +14,8 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Regular meeting info
 
-* WG currently meets fornightly on Mondays.
-* Webex link is not posted publicly.
+* WG currently meets fortnightly on Mondays.
+* Zoom link is not posted publicly.
 * To obtain meeting details, please [visit this web page](https://github.com/mpiwg-sessions/mpi-standard/wiki).
 * If you get a 404 error on the connection details page, please contact the WG leader(s).
 
