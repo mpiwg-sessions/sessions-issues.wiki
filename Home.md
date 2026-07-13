@@ -27,6 +27,7 @@ https://github.com/hppritcha/osu-microbenchmarks-sessions.
 
 ## Current working documents/presentations
 
+* [Draft Document Spawn/Dict/PsetOP](https://docs.google.com/presentation/d/112ca-bCzk9cThQLR1SOoQ_g8HOICEJ_RYbBBUsZkCYA/edit?usp=sharing)
 * [SC 25 MPI BOF](mpi-bof-sc2025.pptx)
 * [Sessions and reinit](sessions_reinit.pdf)
 * A [presentation](slides_mpi_sessions_03_04_2023.odp) presented by Dominik at a couple of WG meetings in April 2023.  
